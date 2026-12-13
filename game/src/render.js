@@ -1,6 +1,7 @@
-// Canvas rendering: painted terrain, unit figures with class silhouettes,
-// range highlights, HUD panels, forecast card, title and end screens.
-// The renderer only reads state; main.js owns every rule and input.
+// Canvas rendering for Barisan Senja: painted dusk terrain, unit figures
+// with class silhouettes, range highlights, HUD panels, forecast card,
+// title and end screens. The renderer only reads state; main.js owns
+// every rule and input, so a frame can be redrawn at any moment safely.
 
 import { BOARD_X, BOARD_Y, CLASSES, COLS, ROWS, STAGES, TEAM, TILE } from './config.js';
 import { key, terrainAt, terrainKeyAt } from './board.js';

@@ -34,7 +34,9 @@ from its own static files — no network, no build step, no libraries.
 
 ## Run it
 
-Open `game/index.html` in a desktop browser, or serve it locally:
+Open `game/index.html` in a desktop browser, or serve it locally
+(the local server is only a convenience for play-testing; the game
+itself needs no server and makes no network requests):
 
 ```sh
 node serve.ts
